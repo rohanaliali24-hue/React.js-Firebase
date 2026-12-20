@@ -1,0 +1,86 @@
+
+.create-poll {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.create-poll h2 {
+  text-align: center;
+}
+
+.create-poll input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.polling-options-container,
+.polling-options-field {
+  margin: 10px 0;
+}
+
+.polling-options-field {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.polling-options-field input {
+  flex: 1;
+}
+
+.create-poll button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #198754;
+  color: white;
+  cursor: pointer;
+}
+
+.create-poll .remove-btn {
+  background: #dc3545;
+}
+
+.create-poll .submit-btn {
+  width: 100%;
+  margin-top: 15px;
+  background: #0d6efd;
+}
+
+.create-poll button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+.create-poll .submit-btn:hover:not(:disabled) {
+  background: #0b5ed7;
+}
+
+.create-poll button:disabled {
+  background: gray;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+
+
+.create-poll .submit-btn {
+  display: block;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.create-poll .submit-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
